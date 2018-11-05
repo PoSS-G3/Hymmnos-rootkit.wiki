@@ -1,0 +1,1 @@
+Hymmnos-Rootkit 是一个以 C 语言写成的，可以被加载进 Linux 内核的 Rootkit 模块。通过 Hymmnos-Rootkit 可以实现如进程隐藏、权限获取、数据包监控等功能。
