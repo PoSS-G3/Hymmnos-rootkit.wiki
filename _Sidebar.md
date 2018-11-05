@@ -3,9 +3,9 @@
 * [构建环境](https://github.com/PoSS-G3/Hymmnos-rootkit/wiki/%E6%9E%84%E5%BB%BA%E7%8E%AF%E5%A2%83)
 * [功能清单](https://github.com/PoSS-G3/Hymmnos-rootkit/wiki/%E5%8A%9F%E8%83%BD%E5%88%97%E8%A1%A8)
 
-## Migration Guide
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+## 安装及配置
+* [从源码编译安装](https://github.com/PoSS-G3/Hymmnos-rootkit/wiki/%E4%BB%8E%E6%BA%90%E7%A0%81%E7%BC%96%E8%AF%91%E5%AE%89%E8%A3%85)
+* [配置项](https://github.com/PoSS-G3/Hymmnos-rootkit/wiki/%E9%85%8D%E7%BD%AE%E9%A1%B9)
 
 ## Communication
 * [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
